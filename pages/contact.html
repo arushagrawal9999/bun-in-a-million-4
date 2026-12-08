@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Location | Bun in a Million — Jabalpur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+
+  <header class="site-header site-header--solid">
+    <div class="container site-header__inner">
+      <a href="../index.html" class="brand-logo">
+        <img src="../assets/images/logo.png" alt="Bun in a Million" class="brand-logo__img" onerror="this.style.display='none'">
+        <div>
+          <span class="brand-logo__text">Bun in a Million</span>
+          <span class="brand-logo__sub">Civil Lines • Jabalpur</span>
+        </div>
+      </a>
+      <nav class="nav-desktop">
+        <a href="../index.html" class="nav-desktop__link">Home</a>
+        <a href="menu.html" class="nav-desktop__link">Menu</a>
+        <a href="about.html" class="nav-desktop__link">About</a>
+        <a href="gallery.html" class="nav-desktop__link">Gallery</a>
+        <a href="contact.html" class="nav-desktop__link is-active">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="booking.html" class="btn btn--primary btn--sm">Book a Table</a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu">
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer">
+    <ul class="mobile-drawer__list">
+      <li><a href="../index.html" class="mobile-drawer__link">Home</a></li>
+      <li><a href="menu.html" class="mobile-drawer__link">Menu</a></li>
+      <li><a href="about.html" class="mobile-drawer__link">Our Story</a></li>
+      <li><a href="gallery.html" class="mobile-drawer__link">Gallery</a></li>
+      <li><a href="booking.html" class="mobile-drawer__link">Book a Table</a></li>
+      <li><a href="contact.html" class="mobile-drawer__link">Contact</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Find Us</span>
+        <h1 class="page-banner__title">Pull up to 303, Mall Road.</h1>
+        <p class="page-banner__lead">Right in South Civil Lines, Jabalpur—easy to reach, easy to park, and always stocked with hot fries and cold shakes.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container booking-split">
+        <div style="display: flex; flex-direction: column; gap: 1.5rem;">
+          <div class="info-card">
+            <h2 style="font-family: var(--font-serif); font-size: 1.45rem;">Store Address &amp; Hours</h2>
+            <p style="margin-top: 0.75rem; color: var(--color-ink-muted);">
+              303, Mall Rd, South Civil Lines, Jabalpur, Madhya Pradesh 482001
+            </p>
+            <p style="margin-top: 0.5rem; color: var(--color-ink-muted);">
+              <strong>Daily Hours:</strong> 11:30 AM – 11:00 PM
+            </p>
+            <div style="margin-top: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.75rem;">
+              <a href="https://maps.app.goo.gl/CeYvcRKA2i21X98h9" target="_blank" rel="noopener" class="btn btn--primary btn--sm">Open Google Maps ↗</a>
+              <a href="https://www.instagram.com/bun.in.a.million/?hl=en" target="_blank" rel="noopener" class="btn btn--outline btn--sm">Instagram DM ↗</a>
+            </div>
+          </div>
+
+          <iframe
+            class="map-embed"
+            title="Bun in a Million Jabalpur Map"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=303+Mall+Rd+South+Civil+Lines+Jabalpur+Madhya+Pradesh+482001&output=embed">
+          </iframe>
+        </div>
+
+        <div class="form-card">
+          <h2 style="font-family: var(--font-serif); font-size: 1.65rem; margin-bottom: 0.4rem;">Drop us a message</h2>
+          <p style="color: var(--color-ink-muted); font-size: 0.94rem; margin-bottom: 1.5rem;">Questions about bulk college orders, birthday setups, or feedback? Send a quick note.</p>
+
+          <form id="contact-form">
+            <div class="form-grid">
+              <div class="form-group">
+                <label class="form-label" for="ct-name">Your Name</label>
+                <input class="form-control" id="ct-name" name="name" type="text" placeholder="Riya Verma" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label" for="ct-email">Email or Phone</label>
+                <input class="form-control" id="ct-email" name="contact" type="text" placeholder="riya@example.com" required>
+              </div>
+              <div class="form-group form-group--full">
+                <label class="form-label" for="ct-message">Message</label>
+                <textarea class="form-control" id="ct-message" name="message" rows="4" placeholder="Tell us what's on your mind..." required></textarea>
+              </div>
+              <div class="form-group form-group--full">
+                <button type="submit" class="btn btn--primary" style="width: 100%;">Send Message</button>
+              </div>
+            </div>
+            <div class="form-status" id="contact-status" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 Bun in a Million • 303, Mall Rd, South Civil Lines, Jabalpur</span>
+        <a href="https://www.instagram.com/bun.in.a.million/?hl=en" target="_blank" rel="noopener" style="color: var(--color-gold);">@bun.in.a.million ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+  <script src="../js/booking.js"></script>
+</body>
+</html>

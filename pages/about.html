@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Us | Bun in a Million — Jabalpur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,600;0,9..144,700;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/reset.css">
+  <link rel="stylesheet" href="../css/variables.css">
+  <link rel="stylesheet" href="../css/layout.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/animations.css">
+</head>
+<body>
+
+  <header class="site-header site-header--solid">
+    <div class="container site-header__inner">
+      <a href="../index.html" class="brand-logo">
+        <img src="../assets/images/logo.png" alt="Bun in a Million" class="brand-logo__img" onerror="this.style.display='none'">
+        <div>
+          <span class="brand-logo__text">Bun in a Million</span>
+          <span class="brand-logo__sub">Civil Lines • Jabalpur</span>
+        </div>
+      </a>
+      <nav class="nav-desktop">
+        <a href="../index.html" class="nav-desktop__link">Home</a>
+        <a href="menu.html" class="nav-desktop__link">Menu</a>
+        <a href="about.html" class="nav-desktop__link is-active">About</a>
+        <a href="gallery.html" class="nav-desktop__link">Gallery</a>
+        <a href="contact.html" class="nav-desktop__link">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="booking.html" class="btn btn--primary btn--sm">Book a Table</a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="mobile-drawer" aria-label="Open menu">
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+          <span class="nav-toggle__line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-drawer" id="mobile-drawer">
+    <ul class="mobile-drawer__list">
+      <li><a href="../index.html" class="mobile-drawer__link">Home</a></li>
+      <li><a href="menu.html" class="mobile-drawer__link">Menu</a></li>
+      <li><a href="about.html" class="mobile-drawer__link">Our Story</a></li>
+      <li><a href="gallery.html" class="mobile-drawer__link">Gallery</a></li>
+      <li><a href="booking.html" class="mobile-drawer__link">Book a Table</a></li>
+      <li><a href="contact.html" class="mobile-drawer__link">Contact</a></li>
+    </ul>
+  </div>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="eyebrow">Our Story</span>
+        <h1 class="page-banner__title">Built for Jabalpur’s laid-back burger culture.</h1>
+        <p class="page-banner__lead">Located at 303, Mall Rd, South Civil Lines, we set out to create a warm, unpretentious hangout where great food and easy company meet.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container story-grid">
+        <div class="story-media reveal-up">
+          <div class="story-media__primary">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=85" alt="Warm dining room atmosphere">
+          </div>
+          <div class="story-media__secondary">
+            <img src="https://images.unsplash.com/photo-1594212699903-ec8a3eca50f5?auto=format&fit=crop&w=800&q=85" alt="Gourmet burger closeup">
+          </div>
+        </div>
+
+        <div class="reveal-up reveal-delay-1">
+          <span class="eyebrow">Why We Do It</span>
+          <h2 class="section-title">No shortcuts on the bun, the crunch, or the chill.</h2>
+          <p style="margin-top: 1.25rem; color: var(--color-ink-muted);">
+            Whether you are stopping by after college lectures, catching up with friends over double cheese fries, or grabbing a cold hazelnut frappe on a warm afternoon, Bun in a Million is designed to feel like your regular table.
+          </p>
+          <p style="margin-top: 1rem; color: var(--color-ink-muted);">
+            We balance bold Indian-inspired spice profiles—like our Tandoori Paneer Wrap and Spicy Paneer Crunch Burger—with classic diner comfort, generous portions, and prices that keep the whole group happy.
+          </p>
+          <div style="margin-top: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+            <a href="menu.html" class="btn btn--primary">See What’s Cooking</a>
+            <a href="booking.html" class="btn btn--outline">Book Your Table</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <span>© 2026 Bun in a Million • 303, Mall Rd, South Civil Lines, Jabalpur</span>
+        <a href="https://www.instagram.com/bun.in.a.million/?hl=en" target="_blank" rel="noopener" style="color: var(--color-gold);">@bun.in.a.million ↗</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="../js/main.js"></script>
+</body>
+</html>
